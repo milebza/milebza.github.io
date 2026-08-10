@@ -64,11 +64,11 @@ const About = () => (
       <section>
         <p>For inquiries:<br /> ⊹ <b>hello@milenabaeza.com</b> </p>
 
-        <p> <a
+        <p>Instagram <a
           href="https://www.instagram.com/milena.baeza/"
           target="_blank"
           rel="noreferrer"
-        >ig @milena.baeza</a>
+        >@milena.baeza</a>
         </p>
       </section>
       <br />
