@@ -38,22 +38,26 @@ const About = () => (
 
       <section className="about-home__section">
         <p>
-          Chilean-portuguese photographer based between Paris and Lisbon. Portfolio upon request.
+          Chilean-portuguese photographer based between Paris and Lisbon.
+        <br /><button className="open-portfolio-request-popup about-home__button">
+          <b>Explore my selected work</b>
+        </button>
         </p>
-      </section>
-      <section className="about-home__section">
-        <h2 className="about-home__title">Select clients</h2>
-        <p>Vogue Portugal, Grazia Bulgaria, Triumph, Florentina Leitner, Beatriz Jardinha, Undress Code, BÉHEN, PALMIZA, Maria do Carmo Studio, Mulieris Magazine, Curated by GIRLS, + more</p>
       </section>
       <section>
         <p>For inquiries:<br /> ⊹ <b>hello@milenabaeza.com</b> </p>
 
-        <p>Instagram <a
+        <p>Instagram:<br /> ⊹ <a
           href="https://www.instagram.com/milena.baeza/"
           target="_blank"
           rel="noreferrer"
         >@milena.baeza</a>
         </p>
+      </section>
+
+      <section className="about-home__section">
+        <h2 className="about-home__title">Select clients</h2>
+        <p>Vogue USA, Vogue Portugal, Triumph, Grazia Bulgaria, Florentina Leitner, Beatriz Jardinha, Undress Code, BÉHEN, PALMIZA, Maria do Carmo Studio, Mulieris Magazine, Curated by GIRLS, + more</p>
       </section>
       <br />
       <p><small>© all rights reserved</small></p>
