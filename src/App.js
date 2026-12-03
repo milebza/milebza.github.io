@@ -7,6 +7,7 @@ import {
 
 import Shop from './routes/Shop';
 import About from './routes/About';
+import Success from './routes/Success';
 import ScrollToTop from './components/ScrollToTop';
 
 const App = () => (
@@ -17,6 +18,7 @@ const App = () => (
         <Route exact path="/" element={<About/>} />
         <Route exact path="/about" element={<About/>} />
         <Route exact path="/life-journal" element={<Shop/>} />
+        <Route exact path="/success" element={<Success/>} />
       </Routes>
     </Router>
   </div>
