@@ -1,6 +1,5 @@
 import React from 'react';
 
-import work34 from '../../assets/work-34.jpg';
 import about5 from '../../assets/about-pic-05.JPG';
 import behen01 from '../../assets/behen-01.jpg';
 
@@ -45,21 +44,6 @@ const About = () => (
       <section className="about-home__section">
         <h2 className="about-home__title">Select clients</h2>
         <p>Vogue Portugal, Grazia Bulgaria, Triumph, Florentina Leitner, Beatriz Jardinha, Undress Code, BÉHEN, PALMIZA, Maria do Carmo Studio, Mulieris Magazine, Curated by GIRLS, + more</p>
-        {/* <ul className="about-home__list" aria-label="Client list">
-          <li>Vogue Portugal</li>
-          <li>Grazia Bulgaria</li>
-          <li>Triumph</li>
-          <li>Florentina Leitner</li>
-          <li>Beatriz Jardinha</li>
-          <li>Undress Code</li>
-          <li>BÉHEN</li>
-          <li>Ninfa Handmade</li>
-          <li>PALMIZA</li>
-          <li>Maria do Carmo Studio</li>
-          <li>Mulieris Magazine</li>
-          <li>Curated by GIRLS</li>
-          <li>+ more</li>
-        </ul> */}
       </section>
       <section>
         <p>For inquiries:<br /> ⊹ <b>hello@milenabaeza.com</b> </p>
